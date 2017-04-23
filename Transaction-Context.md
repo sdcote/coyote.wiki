@@ -1,0 +1,5 @@
+Each time a [[Reader|Readers]] read a [[DataFrame]] a new transaction context is created and that [[DataFrame]] is placed in that context. The [[Transform Engine]] then passes that context to all the components configured in the engine using the "Visitor" design pattern.
+
+Transaction Contexts store data to be shared between components for the life of the read-write operation. Anything stored in the transaction context is accessible by all components in the visitor chain. For example, the current row number is stored in the transaction context along with the source frame so each of the components can report any operations and errors using that row number as a correlating identifier.
+
+Once the [[DataFrame]] has been written, the Transaction context and all the data stored within is deleted. If there is more data to be read by the [[Reader|Readers]], a new context is created and the next [[DataFrame]] is read into it.  

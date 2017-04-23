@@ -1,0 +1,3 @@
+Coyote DX Transformers allow the modification of DataField names and values in a given [[DataFrame]]. It also allows new fields to be created resulting in an enrichment of data. 
+
+Alternately, Frame Transforms can remove data to protect sensitive information. One of the earliest uses for transforms was for the encryption of sensitive fields prior to storage in databases and transmission across message bus frameworks.

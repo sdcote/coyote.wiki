@@ -1,0 +1,3 @@
+Within a [[Transaction Context]] there are two [[DataFrames|DataFrame]]. The first is the Source Frame which represents the original record read in by the [[Reader|Readers]] and the second is the [[Working Frame]] which is used and modified by the other components in the framework. After all processing is completed, it is the [[Working Frame]] which is written by the [[Writers]].
+
+The role of the Source Frame is be a reference to the original data and should not be modified. Only the [[Working Frame]] is to be modified. The Source Frame is used as a reference point for component logic when the data in the [[Working Frame]] may have been lost or modified.

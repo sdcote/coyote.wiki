@@ -1,0 +1,3 @@
+The Coyote DX Transform Context is an operational context which is used to share data between all components in the [[Transform Engine]]. It is passed to each component when it is opened.
+
+The life of a Transform Context is limited to the life of the `run()` operation within the [[Transform Engine]]. It is created when the `run()` method is called and deleted just before the `run()` method returns. It spans the life of many [[Transaction Context]] instances, as they represent individual [[DataFrames|DataFrame]] being processed.

@@ -1,0 +1,7 @@
+Coyote DX Validators are components which perform tests on the [[Working Frame]] within a [[Transaction Context]] and fire events in [[Listeners]] when their conditions are not met. This allows the [[Transform Engine]] to perform data quality checks prior to more expensive processing.
+
+Data validation is performed immediately after [[Filters]] are run and just before the [[Transforms]]. When validation rules are broken, the `onValidationFailed( OperationalContext,String )` event is triggered in all the registered [[Listeners]]. This allows the [[Transform Engine]] to log errors with the [[Working Frame]].
+
+Each validation rule can be configured to cause the [[Transaction Context]] to abort with the `haltOnError=true` configuration option. This will cause the [[Transaction Context]] to skip past the remaining phases. The [[Transform Engine]] will then attempt to read the next record. 
+
+Note, that all the Validators will be run before halting the transaction. If there are 20 Validators and the first one fails and halts the [[Transaction Context]], the remaining 19 will still run, allowing the remaining Validators to fire events in the [[Listeners]] and potentially log the remaining errors encountered with the [[Working Frame]] so the entire record can be corrected before the next run.
