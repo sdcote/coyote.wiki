@@ -1,6 +1,8 @@
 # Overview 
 The Coyote DX project is a toolkit for developers to read and write data from and to different sources and formats. It is designed to provide a quick (5 minutes or less) route to basic extraction, transformation and loading (ETL) of data.
 
+The goal has evolved into creating a data exchange tool along the line of a build tool similar to Maven, Gradle and Ant, where a configuration file (`pom.xml`, `build.gradle` and `build.xml` respectively) is written and run (`mvn`, `gradle` and `ant` respectively). The result being data read from one system and written to another.
+
 ### Problem Domain
 
 Coyote DX is intended to bring together basic tools for reading, writing and marshaling data between systems. Primarily, reading data from one system and writing it into another.
