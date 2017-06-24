@@ -21,7 +21,9 @@ java -jar CoyoteDX.jar extract_my_data.json
 ```
 where we can just edit the `extract_my_data.json` file and re-run the job again with the changes.
 
-No "coding" is necessary, the internal transform engine can be used as it is to read from a source and write to a target all controlled by the simple configuration file.
+No "coding" is necessary, the internal transform engine can be used as it is to read from a source and write to a target all controlled by the simple configuration file. The configuration file controls what tools are called from the library at particular points in the transformation engine run cycle.
+
+There are may useful tools in the Coyote DX library already with more being written weekly. These tools read data, perform tasks and write data and can be used for a variety of applications.
 
 ### Use It In Your Code
 
