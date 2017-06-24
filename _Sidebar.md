@@ -27,7 +27,7 @@
     * [[Clear]]
     * [[Combine]]
     * Move
-    * Zip
+    * Archive
     * Log
     * Touch
     * Custom Tasks
