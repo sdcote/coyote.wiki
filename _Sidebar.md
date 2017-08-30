@@ -28,14 +28,24 @@
     * [[Combine]]
     * Move
     * Archive
+    * Backup
     * Log
     * Touch
+    * Digest
+    * LogEntry
+    * RunJob
+    * Process
+    * ReadeIntoContext
+    * SaveContextValue
+    * CheckSize
+    * Message
     * Custom Tasks
 1. [[Validators]]
     * NotNull
     * NotEmpty
     * Pattern
     * Distinct
+    * Contains
     * Custom Validators
 1. [[Listeners]]
     * ContextLogger
