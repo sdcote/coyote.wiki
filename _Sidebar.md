@@ -6,55 +6,26 @@
 1. [[Quick Start]]
 1. [[Configuration]]
 1. [[Readers]]
-    * [[CSVReader]]
-    * FlatFileReader
-    * JdbcReader
+    * List of Readers
     * Custom Readers
 1. [[Writers]]
-    * CSVWriter
-    * FlatFileWriter
-    * JdbcWriter
-    * JSONWriter
-    * [[XMLWriter]]
+    * List of Writers
     * Custom Writers
 1. [[Filters]]
     * Accept
     * Reject
     * Custom Filters
 1. [[Tasks]]
-    * [[Copy]]
-    * [[Delete]]
-    * [[Clear]]
-    * [[Combine]]
-    * Move
-    * Archive
-    * Backup
-    * Log
-    * Touch
-    * Digest
-    * LogEntry
-    * RunJob
-    * Process
-    * ReadeIntoContext
-    * SaveContextValue
-    * CheckSize
-    * Message
+    * List of Tasks
     * Custom Tasks
 1. [[Validators]]
-    * NotNull
-    * NotEmpty
-    * Pattern
-    * Distinct
-    * Contains
+    * List of Validators
     * Custom Validators
 1. [[Listeners]]
-    * ContextLogger
-    * [[DataProfiler]]
+    * List of Listeners
     * Custom Listeners
 1. [[Transforms]]
-    * [[Set]]
-    * [[Remove]]
-    * Convert
+    * List of Transforms
     * Custom Transforms
 1. [[Mappers]]
 1. [[Context]]
