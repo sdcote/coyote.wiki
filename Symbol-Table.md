@@ -51,6 +51,8 @@ Any numeric symbol can include the standard Java [[DecimalFormat|https://docs.or
 | CurrentRunDate | String| Current run date in "yyyy-MM-dd" format. |
 | CurrentRunTime | String | Current run time in "HH:mm:ss.SSS" format. |
 | CurrentRunDateTime | String | Current run date in "yyyy-MM-dd HH:mm:ss.SSS" format. |
+| CurrentRunEpochMillis| Numeric | Current run date in milliseconds from the epoch (1970-01-01T00:00:00). |
+| CurrentRunEpochSeconds | Numeric | Current run date in seconds from the epoch (1970-01-01T00:00:00). |
 | SPM | Numeric| Seconds Past Midnight - How far along in the day it is. |
 | STM | Numeric | Seconds Till Midnight - How far along in the day it is. |
 | Second | String | The second of the minute of the run date. |
