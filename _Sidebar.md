@@ -6,7 +6,7 @@
 1. [[Quick Start]]
 1. [[Configuration]]
 1. [[Readers]]
-    * List of Readers
+    * [[List of Readers]]
     * Custom Readers
 1. [[Writers]]
     * List of Writers
