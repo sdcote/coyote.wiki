@@ -5,6 +5,7 @@
 1. [[Transform Engine]]
 1. [[Quick Start]]
 1. [[Configuration]]
+1. [[Secrets Vault]]
 1. [[Readers]]
     * [[List of Readers]]
     * Custom Readers
