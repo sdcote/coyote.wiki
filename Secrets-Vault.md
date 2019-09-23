@@ -46,7 +46,7 @@ The vault looks for the master password to decrypt the vault in a system propert
 @if "%DEBUG%" == "" @echo off
 set CDX_OPTS= -Dvault.secret=MySecretPassword
 ```
-The cdx_pre scripts are located in the home directory of the user running Coyote DX and should be protected from being read by any other user. Making this file readable by only the owner helps prevent anyone else from accessing the master password.
+The `cdx_pre` scripts are located in the home directory of the user running Coyote DX. **NOTE:** the `cdx_pre` scripts should be protected from being read by _**any other user**_. Making this file readable by only the owner helps prevent anyone else from accessing the master password. **Your secrets are only as secure as your master password.**
 
 Additionally, it is a good idea to create a compensating entry in the `cdx_post` scripts to remove the password from your environment variables once the job completes:
 ```
